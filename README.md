@@ -33,6 +33,17 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\create_shortcut.ps1
 
 FastAPI serves the production build from `frontend/dist` at `/`; `/visualizer` is handled as an SPA route. The API remains on the same origin, so the app works with only one server and no Vite dev process.
 
+## Screens
+
+### Main console
+![Twilight DJ main console](docs/screenshots/01-console.jpg)
+
+### Party queue / AI EAR
+![Twilight DJ Party AI Ear](docs/screenshots/02-party-ai-ear.jpg)
+
+### Projector telemetry
+![Twilight DJ projector](docs/screenshots/03-projector.jpg)
+
 ## Quick start (development)
 
 ```powershell
