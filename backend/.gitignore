@@ -1,0 +1,38 @@
+# Environment / Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime storage (keep empty folder markers)
+storage/**
+!storage/**/
+!storage/**/.gitkeep
+frontend/dist/
+*.lnk
+.tmp_*/
+.tmp_*.zip
+.tmp_*.log
+.pip-*.log
+.server-*.log
+
+# Exports / secrets
+exports/*
+!exports/.gitkeep
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Audio artifacts
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.aac

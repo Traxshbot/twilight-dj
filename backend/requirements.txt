@@ -1,0 +1,36 @@
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.34
+numpy==1.26.4
+scipy==1.14.1
+librosa==0.11.0
+soundfile==0.14.0
+pyrubberband==0.4.0
+pedalboard==0.9.26
+demucs==4.1.0
+# CPU-only wheel: setup_backend.ps1 installs torch from the PyTorch CPU index
+# before resolving this file, so no CUDA/NVIDIA packages are pulled in.
+torch==2.15.0
+onnxruntime==1.20.1
+pretty-midi==0.2.11.post0
+mir-eval==0.8.2
+resampy==0.4.2
+scikit-learn==1.9.1
+lameenc==1.9.0
+imageio-ffmpeg==0.6.0
+mutagen==1.48.1
+spotipy==2.26.0
+yt-dlp==2026.11.23
+aiogram==3.34.0
+qrcode==8.2
+# Native Windows shell (uses the system Edge WebView2 runtime, not Electron).
+pywebview==6.2.1
+typing-extensions==4.16.0
+setuptools<81
+# Windows-only: supplies the MSVC runtime DLLs to the isolated venv
+# without requiring an administrator install of vc_redist.
+msvc-runtime==14.51.36231; sys_platform == "win32"
+# basic-pitch 0.4.0 is installed separately with --no-deps.
+# It runs through the bundled ONNX model and onnxruntime, avoiding its
+# outdated TensorFlow<2.15.1 pin which has no Python 3.12 wheels.
+# See setup_backend.ps1 or README.md for the exact command.

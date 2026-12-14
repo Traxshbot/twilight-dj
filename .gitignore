@@ -1,0 +1,55 @@
+# Dependencies / builds
+node_modules/
+venv/
+.venv/
+backend/.venv/
+dist/
+frontend/dist/
+dist-ssr/
+.vite/
+*.local
+*.lnk
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.pem
+*.key
+*.p12
+
+# Runtime data (keep empty folder markers)
+temp/
+uploads/
+stems_cache/
+backend/storage/**
+!backend/storage/
+!backend/storage/**/
+!backend/storage/**/.gitkeep
+exports/*
+!exports/.gitkeep
+
+# Logs
+*.log
+
+# Audio artifacts
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.aac
+
+# OS
+.DS_Store
+Thumbs.db
